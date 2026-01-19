@@ -1,0 +1,14 @@
+[workspace]
+members=["game"]
+
+[package]
+name = "sdl3clone"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+sdl3 = "0.16.0"
+
+[dependencies]
+game = { path = "./game" }
+sdl3 = { workspace = true } 
